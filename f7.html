@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Responsive Web</title>
+ <style>
+ * {
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+ }
+ body {
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ line-height: 1.6;
+ color: #333;
+ background-color: #f4f4f9;
+ }
+ header {
+ background-color: #ad72f0;
+ color: #fff;
+ padding: 2rem;
+ text-align: center;
+ }
+ nav {
+ background-color: #343536;
+ display: flex;
+ justify-content: center;
+ }
+ nav a {
+ color: #fff;
+ padding: 1rem 1.5rem;
+ text-decoration: none;
+ text-align: center;
+ }
+ nav a:hover {
+ background-color: #4a4b4c;
+ }
+ .container {
+ display: flex;
+ max-width: 1200px;
+ margin: 2rem auto;
+ padding: 0 1rem;
+ gap: 20px;
+ }
+ .main-content {
+ flex: 3;
+ background: #fff;
+ padding: 2rem;
+ border-radius: 8px;
+ box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+ }
+ .sidebar {
+ flex: 1;
+ background-color: #fff;
+ padding: 2rem;
+ border-radius: 8px;
+ box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+ }
+ footer {
+ background-color: #343536;
+ color: #fff;
+ text-align: center;
+ padding: 1.5rem;
+ margin-top: 2rem;
+ }
+ @media (max-width: 960px) {
+ .container {
+ gap: 15px;
+ margin: 1rem auto;
+ }
+
+ .main-content, .sidebar {
+ padding: 1.5rem;
+ }
+ }
+ @media (max-width: 600px) {
+ nav {
+ flex-direction: column;
+ }
+ nav a {
+ border-bottom: 1px solid #242526;
+ }
+ .container {
+ flex-direction: column;
+ }
+ .main-content, .sidebar {
+ flex: none;
+ width: 100%;
+ }
+ }
+ </style>
+</head>
+<body>
+ <header>
+ <h1>KEVIN'S WEBSITE</h1>
+ </header>
+ <nav>
+ <a href="#">Home</a>
+ <a href="#">About</a>
+ <a href="#">Services</a>
+ <a href="#">Contact</a>
+ </nav>
+ <div class="container">
+ <main class="main-content">
+ <h2>Main Area</h2>
+ <p>Welcome to my website!</p>
+ </main>
+
+ <aside class="sidebar">
+ <h3>Sidebar</h3>
+ <p>This is where all the other clickable links go</p>
+ </aside>
+ </div>
+ <footer>
+ <p>&copy; 2026 Kevin's Website.</p>
+ </footer>
+</body>
+</html>
